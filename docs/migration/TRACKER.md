@@ -19,7 +19,7 @@ New repo: [gopakumar-k-a/my-shop](https://github.com/gopakumar-k-a/my-shop)
 
 | Status | # | Spec | Phase | Branch | PR | Merged | Notes |
 |---|---|---|---|---|---|---|---|
-| ⬜ | 00 | [foundation](specs/00-foundation.md) | 1 | | | | |
+| ✅ | 00 | [foundation](specs/00-foundation.md) | 1 | spec/00-foundation | [#1](https://github.com/gopakumar-k-a/my-shop/pull/1) | 2026-12-12 | Phase 1 complete. |
 | ⬜ | 01 | [auth-account](specs/01-auth-account.md) | 2 | | | | |
 | ⬜ | 02 | [catalog](specs/02-catalog.md) | 2 | | | | |
 | ⬜ | 03 | [cart](specs/03-cart.md) | 2 | | | | |
