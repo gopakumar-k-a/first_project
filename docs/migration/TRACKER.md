@@ -31,8 +31,8 @@ New repo: [gopakumar-k-a/my-shop](https://github.com/gopakumar-k-a/my-shop)
 | ✅ | 09 | [orders](specs/09-orders.md) | 3 | spec/09-orders | [#10](https://github.com/gopakumar-k-a/my-shop/pull/10) | 2026-12-15 | Phase 3 complete. [Report](../spec_implementation_reports/09-orders.md) |
 | ✅ | 10 | [reviews](specs/10-reviews.md) | 4 | spec/10-reviews | [#11](https://github.com/gopakumar-k-a/my-shop/pull/11) | 2026-12-15 | [Report](../spec_implementation_reports/10-reviews.md) |
 | ✅ | 11 | [content-contact](specs/11-content-contact.md) | 4 | spec/11-content-contact | [#12](https://github.com/gopakumar-k-a/my-shop/pull/12) | 2026-12-15 | Phase 4 complete. [Report](../spec_implementation_reports/11-content-contact.md) |
-| 🚧 | 12 | [admin-auth-dashboard](specs/12-admin-auth-dashboard.md) | 5 | spec/12-admin-auth-dashboard | | | |
-| ⬜ | 13 | [admin-catalog](specs/13-admin-catalog.md) | 5 | | | | |
+| ✅ | 12 | [admin-auth-dashboard](specs/12-admin-auth-dashboard.md) | 5 | spec/12-admin-auth-dashboard | [#13](https://github.com/gopakumar-k-a/my-shop/pull/13) | 2026-12-15 | [Report](../spec_implementation_reports/12-admin-auth-dashboard.md) |
+| 🚧 | 13 | [admin-catalog](specs/13-admin-catalog.md) | 5 | spec/13-admin-catalog | | | |
 | ⬜ | 14 | [admin-orders](specs/14-admin-orders.md) | 5 | | | | |
 | ⬜ | 15 | [admin-users](specs/15-admin-users.md) | 5 | | | | |
 | ⬜ | 16 | [admin-banners](specs/16-admin-banners.md) | 5 | | | | |
