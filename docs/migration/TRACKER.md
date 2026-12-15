@@ -35,8 +35,8 @@ New repo: [gopakumar-k-a/my-shop](https://github.com/gopakumar-k-a/my-shop)
 | ✅ | 13 | [admin-catalog](specs/13-admin-catalog.md) | 5 | spec/13-admin-catalog | [#14](https://github.com/gopakumar-k-a/my-shop/pull/14) | 2026-12-15 | [Report](../spec_implementation_reports/13-admin-catalog.md) |
 | ✅ | 14 | [admin-orders](specs/14-admin-orders.md) | 5 | spec/14-admin-orders | [#15](https://github.com/gopakumar-k-a/my-shop/pull/15) | 2026-12-15 | [Report](../spec_implementation_reports/14-admin-orders.md) |
 | ✅ | 15 | [admin-users](specs/15-admin-users.md) | 5 | spec/15-admin-users | [#16](https://github.com/gopakumar-k-a/my-shop/pull/16) | 2026-12-15 | [Report](../spec_implementation_reports/15-admin-users.md) |
-| 🚧 | 16 | [admin-banners](specs/16-admin-banners.md) | 5 | spec/16-admin-banners | | | |
-| ⬜ | 17 | [legacy-ui-ux-parity](specs/17-legacy-ui-ux-parity.md) | 5B (UI/UX Parity) | | | | Exact 1:1 visual, CSS/asset & UX parity with `first_project` (`views/user/*` & `views/admin/*`) |
+| ✅ | 16 | [admin-banners](specs/16-admin-banners.md) | 5 | spec/16-admin-banners | [#17](https://github.com/gopakumar-k-a/my-shop/pull/17) | 2026-12-15 | Phase 5 complete. [Report](../spec_implementation_reports/16-admin-banners.md) |
+| 🚧 | 17 | [legacy-ui-ux-parity](specs/17-legacy-ui-ux-parity.md) | 5B (UI/UX Parity) | spec/17-legacy-ui-ux-parity | | | Exact 1:1 visual, CSS/asset & UX parity with `first_project` (`views/user/*` & `views/admin/*`) |
 
 ## Phase 6: Data migration and cutover
 
