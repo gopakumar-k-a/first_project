@@ -25,7 +25,7 @@ New repo: [gopakumar-k-a/my-shop](https://github.com/gopakumar-k-a/my-shop)
 | ✅ | 03 | [cart](specs/03-cart.md) | 2 | spec/03-cart | [#4](https://github.com/gopakumar-k-a/my-shop/pull/4) | 2026-12-15 | |
 | ✅ | 04 | [wishlist](specs/04-wishlist.md) | 2 | spec/04-wishlist | [#5](https://github.com/gopakumar-k-a/my-shop/pull/5) | 2026-12-15 | |
 | ✅ | 05 | [addresses](specs/05-addresses.md) | 2 | spec/05-addresses | [#6](https://github.com/gopakumar-k-a/my-shop/pull/6) | 2026-12-15 | Phase 2 complete. |
-| ⬜ | 06 | [wallet-referral](specs/06-wallet-referral.md) | 3 | | | | |
+| ✅ | 06 | [wallet-referral](specs/06-wallet-referral.md) | 3 | spec/06-wallet-referral | [#7](https://github.com/gopakumar-k-a/my-shop/pull/7) | 2026-12-15 | |
 | ⬜ | 07 | [coupons](specs/07-coupons.md) | 3 (customer) + 5 (admin) | | | | |
 | ⬜ | 08 | [checkout-payments](specs/08-checkout-payments.md) | 3 | | | | |
 | ⬜ | 09 | [orders](specs/09-orders.md) | 3 | | | | |
