@@ -28,8 +28,8 @@ New repo: [gopakumar-k-a/my-shop](https://github.com/gopakumar-k-a/my-shop)
 | ✅ | 06 | [wallet-referral](specs/06-wallet-referral.md) | 3 | spec/06-wallet-referral | [#7](https://github.com/gopakumar-k-a/my-shop/pull/7) | 2026-12-15 | |
 | ✅ | 07 | [coupons](specs/07-coupons.md) | 3 (customer) + 5 (admin) | spec/07-coupons | [#8](https://github.com/gopakumar-k-a/my-shop/pull/8) | 2026-12-15 | [Report](../spec_implementation_reports/07-coupons.md) |
 | ✅ | 08 | [checkout-payments](specs/08-checkout-payments.md) | 3 | spec/08-checkout-payments | [#9](https://github.com/gopakumar-k-a/my-shop/pull/9) | 2026-12-15 | [Report](../spec_implementation_reports/08-checkout-payments.md) |
-| 🚧 | 09 | [orders](specs/09-orders.md) | 3 | spec/09-orders | | | |
-| ⬜ | 10 | [reviews](specs/10-reviews.md) | 4 | | | | |
+| ✅ | 09 | [orders](specs/09-orders.md) | 3 | spec/09-orders | [#10](https://github.com/gopakumar-k-a/my-shop/pull/10) | 2026-12-15 | Phase 3 complete. [Report](../spec_implementation_reports/09-orders.md) |
+| 🚧 | 10 | [reviews](specs/10-reviews.md) | 4 | spec/10-reviews | | | |
 | ⬜ | 11 | [content-contact](specs/11-content-contact.md) | 4 | | | | |
 | ⬜ | 12 | [admin-auth-dashboard](specs/12-admin-auth-dashboard.md) | 5 | | | | |
 | ⬜ | 13 | [admin-catalog](specs/13-admin-catalog.md) | 5 | | | | |
