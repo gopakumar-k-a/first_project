@@ -13,9 +13,9 @@ You're building **one spec** of the jersyman migration, from reading it to a mer
 
 | | |
 |---|---|
-| Legacy repo (source of truth, mostly read-only) | `C:/Users/user/Documents/personal project/first_project` |
+| Legacy repo (source of truth, mostly read-only) | `C:\Users\gopak\OneDrive\Documents\personal project\first_project` |
 | Migration docs | `<legacy>/docs/migration/` (README, 00-architecture, 01-data-model, TRACKER, `specs/`) |
-| New repo (where the code goes) | `C:/Users/user/Documents/personal project/my-shop` |
+| New repo (where the code goes) | `C:\Users\gopak\OneDrive\Documents\personal project\my-shop` |
 | GitHub | `gopakumar-k-a/my-shop`, base branch `main` |
 | Git identity for both repos | `gopakumar-k-a` / `gopak9145@gmail.com` (already set per repo; verify, don't change global config) |
 | GitHub API access | The **github-personal** MCP server (tools named `mcp__github-personal__*`). `gh` isn't installed. Never use a work account or any other GitHub MCP |
