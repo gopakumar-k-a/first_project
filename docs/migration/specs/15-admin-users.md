@@ -44,3 +44,6 @@
 - Unblocking lets them log in again.
 - Blocking an admin returns 409.
 - The page count matches the number of customers.
+
+## UI/UX parity requirement
+Match the legacy admin layout, user table, and confirmation UX (`public/admin-assets/css/main.css`, `views/admin/sideNav.ejs`, `views/admin/header.ejs`, `views/admin/usersList.ejs`) using Next.js/React components while enforcing `AUSR-D1`..`AUSR-D6`.

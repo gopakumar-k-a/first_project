@@ -52,3 +52,6 @@ Every write triggers storefront revalidation (tag `home`, and `about` for that s
 - Replacing a banner's image deletes the old file.
 - `targetUrl: "javascript:alert(1)"` is rejected.
 - A new banner has both `slot` and `name` set to the same value.
+
+## UI/UX parity requirement
+Match the legacy admin layout, banner cards/table, and crop/edit UX (`public/admin-assets/css/main.css`, `views/admin/sideNav.ejs`, `views/admin/header.ejs`, `views/admin/banner.ejs`, `views/admin/editBanner.ejs`) using Next.js/React components (with `react-easy-crop` replacing Cropper.js) while enforcing `ABAN-D1`..`ABAN-D7`.

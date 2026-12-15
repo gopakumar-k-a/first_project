@@ -81,3 +81,6 @@ Renames don't lowercase (create does) and don't check case-insensitive duplicate
 - Renaming a product to an existing name in a different case is rejected.
 - Removing an image from a product deletes the file; a product can't be saved with zero images.
 - Deleting a brand that's used by products returns 409 with the count.
+
+## UI/UX parity requirement
+Match the legacy admin visual layout and UX (`public/admin-assets/css/main.css`, `views/admin/sideNav.ejs`, `views/admin/header.ejs`, `views/admin/productList.ejs`, `views/admin/addProduct.ejs`, `views/admin/editProduct.ejs`, `views/admin/CategoryManagement.ejs`, `views/admin/updateCat.ejs`) using React/Next.js components without dropping validation or server guarantees. Any remaining visual differences from earlier admin pages are unified in [17-legacy-ui-ux-parity](17-legacy-ui-ux-parity.md).

@@ -64,3 +64,6 @@ Moving a Razorpay order whose payment is still `pending` to `processing` or beyo
 - Delivering a COD order sets `paymentStatus: success`.
 - Every change adds a `statusHistory` entry with the admin's id.
 - Filtering by `status=shipped&paymentMethod=cod` returns only matching orders.
+
+## UI/UX parity requirement
+Match the legacy admin layout, tables, cards, and detail UX (`public/admin-assets/css/main.css`, `views/admin/sideNav.ejs`, `views/admin/header.ejs`, `views/admin/allOrders.ejs`, `views/admin/singleOrderDetails.ejs`) using Next.js/React components while enforcing `AORD-D1`..`AORD-D7`.

@@ -48,7 +48,7 @@ Set the spec's tracker row to 🚧 with the branch name (local edit for now; it'
 Read, in this order:
 1. The spec, all of it.
 2. `00-architecture.md` and `01-data-model.md`. They set conventions the spec doesn't repeat (error format, auth, ids instead of array positions, money in whole rupees, Zod in `packages/shared`, legacy-compatible schemas).
-3. Every **legacy source file** the spec lists, so you know the real behaviour, including the bugs the spec says to fix.
+3. Every **legacy source file** the spec lists (controllers, models, AND **legacy EJS views** under `views/user/*.ejs` / `views/admin/*.ejs` plus referenced theme CSS in `public/style.css`, `public/css/*`, `public/admin-assets/css/main.css`), so you know both the real backend behaviour AND the exact UI/UX layout, styling, and user flow.
 4. The existing my-shop code you'll touch, so you follow its patterns rather than inventing parallel ones.
 
 If the legacy code contradicts what the spec says the legacy app does, the code is right: fix the spec's description (in `first_project`) and mention it in the PR. If you want to **deviate** from a spec decision, don't do it silently. Either follow the spec, or stop and ask.
@@ -61,7 +61,10 @@ Build in this order, because the pages depend on real endpoints and the rules mu
 1. **Shared:** Zod schemas, types and constants in `packages/shared`.
 2. **API:** model changes (add-only), service (business rules), controller, routes, mounted under `/api/v1`. Admin routes go on the admin router, which already requires admin.
 3. **API tests:** one or more tests per acceptance criterion that the API can check. Use mongodb-memory-server; never a real database.
-4. **Web:** pages, components, server-side data fetching, loading, empty and error states, redirects from legacy URLs listed in the spec.
+4. **Web:** pages, components, server-side data fetching, loading, empty and error states, redirects from legacy URLs listed in the spec — built for **1:1 UI and UX parity** with `first_project`:
+   - Match the exact visual appearance, layout, colors, typography, navigation structure (`views/user/header.ejs`, `footer.ejs`, `userSidebar.ejs`, `views/admin/sideNav.ejs`, `header.ejs`), component hierarchy, and step-by-step UX flows of the corresponding `first_project` `.ejs` templates (Limupa storefront styling from `public/style.css` + `public/css/*` for storefront pages; Evara admin styling from `public/admin-assets/css/main.css` for `/admin/*` pages).
+   - Keep Next.js App Router React state, JSX XSS escaping, server-authoritative pricing/totals, and Zod validation intact; implement interactive widgets (carousels, zoom/gallery, tabs, confirmation dialogs) as clean React components rather than running jQuery DOM-mutating plugins (`owl.carousel`, `nice-select`, `meanmenu`) over React-managed DOM.
+   - Replace broken legacy patterns noted in the spec (e.g. unauthenticated client mutations or missing error handling) without changing the visual design or user journey unless a defect table entry explicitly requires a UX change.
 5. **Web tests:** Playwright for the criteria that are about pages.
 
 Stay inside this spec's scope. If it needs something from a later spec, build the smallest stub that later spec can replace, and say so in the PR. Don't port code that the spec says to drop.
@@ -93,7 +96,7 @@ Implements [docs/migration/specs/<file>](https://github.com/gopakumar-k-a/first_
 
 ## What's in it
 - API: … (endpoints added)
-- Web: … (pages added)
+- Web: … (pages added, noting legacy `.ejs` view parity)
 - Shared: …
 
 ## Acceptance criteria

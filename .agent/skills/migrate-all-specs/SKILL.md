@@ -10,7 +10,7 @@ description: >-
 
 # migrate-all-specs
 
-Continuously execute the `jersyman` → `my-shop` migration specs (`00` through `16`) **one spec after another, non-stop**, building each spec via [migrate-spec](../migrate-spec/SKILL.md) until every spec in `docs/migration/TRACKER.md` is `✅` (or a hard blocker is reached).
+Continuously execute the `jersyman` → `my-shop` migration specs (`00` through `17`) **one spec after another, non-stop**, building each spec via [migrate-spec](../migrate-spec/SKILL.md) until every spec in `docs/migration/TRACKER.md` is `✅` (or a hard blocker is reached).
 
 ## Fixed Paths & Tooling
 
@@ -37,10 +37,11 @@ Never use a different GitHub account.
 2. **Always use `main` as the base branch.** Every feature branch is created directly from an up-to-date `main`, and every PR targets `--base main`. Never stack one spec's feature branch on top of another unmerged spec branch.
 3. **Verify before PR, merge before advancing.** A spec is only done after local verification passes (`lint`, `typecheck`, `test`, `build`, and `test:e2e` where applicable), a new PR into `main` is opened, GitHub CI checks pass, the PR is squash-merged into `main`, `main` is pulled locally, an implementation report is written under `docs/spec_implementation_reports/`, and `TRACKER.md` is updated to `✅`.
 4. **Run non-stop between specs.** Do not pause to ask for confirmation between specs when checks pass and `main` is clean. Immediately move to the next `⬜` spec in `TRACKER.md`.
+5. **Preserve 1:1 legacy UI & UX parity.** Build all remaining pages (and Spec `17` parity retrofit) to match the exact visual design, layout structure, theme stylesheets/assets, and UX flows of `first_project` (`views/user/*.ejs` with `public/style.css` + `public/css/*`, and `views/admin/*.ejs` with `public/admin-assets/css/main.css`), implemented as React/Next.js components while keeping all security, transactional, XSS, and API invariants intact.
 
 ## Loop Procedure
 
-Repeat the cycle below for each spec in order (`00` → `16`):
+Repeat the cycle below for each spec in order (`00` → `17`):
 
 ### 1. Sync `main` and Select the Next Spec
 
@@ -49,10 +50,10 @@ Repeat the cycle below for each spec in order (`00` → `16`):
    - Run `git -C "<new>" status`. If there are uncommitted user changes or `main` has diverged unpushed commits, **stop** and report to the user.
    - Ensure you are on `main` and up to date:
      `git -C "<new>" switch main` and `git -C "<new>" pull --ff-only`.
-3. Pick the next spec in build order (`00` through `16`):
+3. Pick the next spec in build order (`00` through `17`):
    - If any spec is `🚧` (in progress) and its branch `spec/<NN>-<name>` exists locally or on `origin`, switch to it (rebased/updated against `main` if needed), verify what remains, finish and merge it before starting the next `⬜` spec.
    - Otherwise, select the lowest-numbered spec whose status is `⬜`.
-   - If all specs `00`–`16` are `✅`, verify `main` passes all checks and finish with a summary.
+   - If all specs `00`–`17` are `✅`, verify `main` passes all checks and finish with a summary.
 4. For any earlier spec already marked `✅` whose completion is in doubt (or when starting a run), verify its PR is `MERGED` into `main` and `npm run lint`, `npm run typecheck`, `npm test`, and `npm run build` pass on `main` before branching the next spec.
 
 ### 2. Branch Off `main` and Develop the Spec (via `migrate-spec`)

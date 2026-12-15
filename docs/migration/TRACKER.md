@@ -36,6 +36,7 @@ New repo: [gopakumar-k-a/my-shop](https://github.com/gopakumar-k-a/my-shop)
 | ⬜ | 14 | [admin-orders](specs/14-admin-orders.md) | 5 | | | | |
 | ⬜ | 15 | [admin-users](specs/15-admin-users.md) | 5 | | | | |
 | ⬜ | 16 | [admin-banners](specs/16-admin-banners.md) | 5 | | | | |
+| ⬜ | 17 | [legacy-ui-ux-parity](specs/17-legacy-ui-ux-parity.md) | 5B (UI/UX Parity) | | | | Exact 1:1 visual, CSS/asset & UX parity with `first_project` (`views/user/*` & `views/admin/*`) |
 
 ## Phase 6: Data migration and cutover
 
@@ -61,3 +62,4 @@ Answer these before the spec that needs them. Until then, the spec's default is 
 | COD maximum amount (PAY-D12) | No limit | 08 |
 | Banner sizes per slot (ABAN-D4) | See spec 16 | 16 |
 | About page text (CNT-D7) | Placeholder | 11 |
+| Visual styling & UX parity (owner decision) | Match `first_project` UI/UX 1:1 (`views/user/*`, `views/admin/*`, `public/style.css`, `public/admin-assets/css/main.css`) | 13–17 |
