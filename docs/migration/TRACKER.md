@@ -22,7 +22,7 @@ New repo: [gopakumar-k-a/my-shop](https://github.com/gopakumar-k-a/my-shop)
 | ✅ | 00 | [foundation](specs/00-foundation.md) | 1 | spec/00-foundation | [#1](https://github.com/gopakumar-k-a/my-shop/pull/1) | 2026-12-12 | Phase 1 complete. |
 | ✅ | 01 | [auth-account](specs/01-auth-account.md) | 2 | spec/01-auth-account | [#2](https://github.com/gopakumar-k-a/my-shop/pull/2) | 2026-12-15 | |
 | ✅ | 02 | [catalog](specs/02-catalog.md) | 2 | spec/02-catalog | [#3](https://github.com/gopakumar-k-a/my-shop/pull/3) | 2026-12-15 | |
-| ⬜ | 03 | [cart](specs/03-cart.md) | 2 | | | | |
+| ✅ | 03 | [cart](specs/03-cart.md) | 2 | spec/03-cart | [#4](https://github.com/gopakumar-k-a/my-shop/pull/4) | 2026-12-15 | |
 | ⬜ | 04 | [wishlist](specs/04-wishlist.md) | 2 | | | | |
 | ⬜ | 05 | [addresses](specs/05-addresses.md) | 2 | | | | |
 | ⬜ | 06 | [wallet-referral](specs/06-wallet-referral.md) | 3 | | | | |
