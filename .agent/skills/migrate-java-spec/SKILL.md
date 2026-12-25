@@ -7,5 +7,5 @@ disable-model-invocation: true
 
 # migrate-java-spec
 
-Canonical skill copy synced with `C:\Users\gopak\OneDrive\Documents\personal project\my-shop\.agent\skills\migrate-java-spec\SKILL.md`.
-Always read and follow `C:\Users\gopak\OneDrive\Documents\personal project\my-shop\.agent\skills\migrate-java-spec\SKILL.md` in full against `C:\Users\gopak\OneDrive\Documents\personal project\my-shop\docs\java-specs\TRACKER.md`.
+Canonical skill copy synced with `/home/gopakumar-k-a/Downloads/projects/my-shop/.agent/skills/migrate-java-spec/SKILL.md`.
+Always read and follow `/home/gopakumar-k-a/Downloads/projects/my-shop/.agent/skills/migrate-java-spec/SKILL.md` in full against `/home/gopakumar-k-a/Downloads/projects/my-shop/docs/java-specs/TRACKER.md`.

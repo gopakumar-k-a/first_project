@@ -5,5 +5,5 @@ description: Continuously run the Node apps/api to Java Spring Boot modular mono
 
 # migrate-all-java-specs
 
-Canonical skill copy synced with `C:\Users\gopak\OneDrive\Documents\personal project\my-shop\.agent\skills\migrate-all-java-specs\SKILL.md`.
-Always read and follow `C:\Users\gopak\OneDrive\Documents\personal project\my-shop\.agent\skills\migrate-all-java-specs\SKILL.md` (and `migrate-java-spec`) in full against `C:\Users\gopak\OneDrive\Documents\personal project\my-shop\docs\java-specs\TRACKER.md`.
+Canonical skill copy synced with `/home/gopakumar-k-a/Downloads/projects/my-shop/.agent/skills/migrate-all-java-specs/SKILL.md`.
+Always read and follow `/home/gopakumar-k-a/Downloads/projects/my-shop/.agent/skills/migrate-all-java-specs/SKILL.md` (and `migrate-java-spec`) in full against `/home/gopakumar-k-a/Downloads/projects/my-shop/docs/java-specs/TRACKER.md`.

@@ -16,12 +16,12 @@ Continuously execute the `jersyman` → `my-shop` migration specs (`00` through 
 
 | | |
 |---|---|
-| Legacy repo (docs & source of truth) | `C:\Users\gopak\OneDrive\Documents\personal project\first_project` |
-| New repo (`my-shop`) | `C:\Users\gopak\OneDrive\Documents\personal project\my-shop` |
-| Tracker | `C:\Users\gopak\OneDrive\Documents\personal project\first_project\docs\migration\TRACKER.md` |
-| Implementation reports | `C:\Users\gopak\OneDrive\Documents\personal project\first_project\docs\spec_implementation_reports\<NN>-<name>.md` |
-| Specs | `<legacy>\docs\migration\specs\*.md` |
-| Per-spec procedure | `C:\Users\gopak\OneDrive\Documents\personal project\first_project\.agent\skills\migrate-spec\SKILL.md` |
+| Legacy repo (docs & source of truth) | `/home/gopakumar-k-a/Downloads/projects/first_project` |
+| New repo (`my-shop`) | `/home/gopakumar-k-a/Downloads/projects/my-shop` |
+| Tracker | `/home/gopakumar-k-a/Downloads/projects/first_project/docs/migration/TRACKER.md` |
+| Implementation reports | `/home/gopakumar-k-a/Downloads/projects/first_project/docs/spec_implementation_reports/<NN>-<name>.md` |
+| Specs | `<legacy>/docs/migration/specs/*.md` |
+| Per-spec procedure | `/home/gopakumar-k-a/Downloads/projects/first_project/.agent/skills/migrate-spec/SKILL.md` |
 | GitHub repo & base branch | `gopakumar-k-a/my-shop`, base branch `main` |
 | GitHub account | `gopakumar-k-a` (`gopak9145@gmail.com`) |
 
@@ -46,7 +46,7 @@ Repeat the cycle below for each spec in order (`00` → `17`):
 ### 1. Sync `main` and Select the Next Spec
 
 1. Read `docs/migration/TRACKER.md`.
-2. Check `<new>\` git state:
+2. Check `<new>/` git state:
    - Run `git -C "<new>" status`. If there are uncommitted user changes or `main` has diverged unpushed commits, **stop** and report to the user.
    - Ensure you are on `main` and up to date:
      `git -C "<new>" switch main` and `git -C "<new>" pull --ff-only`.
@@ -58,7 +58,7 @@ Repeat the cycle below for each spec in order (`00` → `17`):
 
 ### 2. Branch Off `main` and Develop the Spec (via `migrate-spec`)
 
-For all per-spec development work, **read and follow `C:\Users\gopak\OneDrive\Documents\personal project\first_project\.agent\skills\migrate-spec\SKILL.md`**, specifically:
+For all per-spec development work, **read and follow `/home/gopakumar-k-a/Downloads/projects/first_project/.agent/skills/migrate-spec/SKILL.md`**, specifically:
 - **Section 2 (Check it's ready to build):** verify prerequisite specs are `✅`, `my-shop` is clean on `main`, apply spec defaults for open owner decisions, and mark the spec `🚧` in `TRACKER.md`.
 - **Section 3 (Read before writing):** read the entire spec, `00-architecture.md`, `01-data-model.md`, every listed legacy source file, and the existing `my-shop` files you will touch (fixing the spec in `first_project` if legacy code contradicts it).
 - **Section 4 (Build):** create `spec/<NN>-<name>` directly from `main` (`git -C "<new>" switch -c spec/<NN>-<name>`) and build in the exact order defined in `migrate-spec` (`packages/shared` → `apps/api` → API Vitest tests → `apps/web` → Playwright E2E tests), committing logical steps on the feature branch.
